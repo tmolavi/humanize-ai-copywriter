@@ -66,3 +66,11 @@ humanize-ai-copywriter clone-voice https://molavi.pro/research
 ## 📄 Licencia
 
 Distribuido bajo la **Licencia MIT**. Creado por **Taghi Molavi** (contact@molavi.pro).
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Arquitectura e Integración en el Ecosistema
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: Herramienta multilingüe de optimización de textos naturales integrada con los flujos de contenido y GEO de la Capa 4.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
