@@ -66,3 +66,11 @@ humanize-ai-copywriter clone-voice https://molavi.pro/research
 ## 📄 Lisans
 
 Bu proje **MIT Lisansı** altında sunulmaktadır. Geliştirici: **Taghi Molavi** (contact@molavi.pro).
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Mimari ve Ekosistem Entegrasyonu
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: Katman 4 içerik ve GEO iş akışlarıyla uyumlu çok dilli doğal metin optimizasyon aracı.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

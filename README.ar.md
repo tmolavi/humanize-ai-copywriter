@@ -70,3 +70,11 @@ humanize-ai-copywriter clone-voice https://molavi.pro/research
 هذا المشروع متاح بموجب **رخصة MIT**. تم تطويره بواسطة **تقي مولوي** (contact@molavi.pro).
 
 </div>
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## البنية المعمارية والتكامل في المنظومة
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: أداة تحسين النصوص الطبيعية متعددة اللغات والمتكاملة مع مسارات المحتوى وGEO في الطبقة الرابعة.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
